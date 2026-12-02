@@ -162,6 +162,10 @@ app.patch("/agendamentos/:id/cancelar", (req, res) => {
 });
 
 // Iniciar servidor
-app.listen(porta, () => {
-  console.log(`Servidor iniciado na porta ${porta}`);
-});
+if (require.main === module) {
+  app.listen(porta, () => {
+    console.log(`Servidor iniciado na porta ${porta}`);
+  });
+}
+
+module.exports = app;
