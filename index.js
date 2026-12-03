@@ -127,7 +127,7 @@ app.post("/agendamentos", (req, res) => {
   agendamentos.push(novoAgendamento);
 
   return res.status(201).json({
-    mensagem: "Agendamento criado com sucesso",
+    mensagem: "Agendamento realizado e confirmado com sucesso",
     agendamento: novoAgendamento
   });
 });
